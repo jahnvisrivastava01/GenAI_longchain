@@ -8,8 +8,7 @@
   <img src="https://img.shields.io/badge/Python-3.11+-blue?style=for-the-badge&logo=python">
   <img src="https://img.shields.io/badge/LangChain-Framework-green?style=for-the-badge">
   <img src="https://img.shields.io/badge/HuggingFace-LLMs-yellow?style=for-the-badge&logo=huggingface">
-  <img src="https://img.shields.io/badge/Status-Learning-orange?style=for-the-badge">
-</p>
+  
 
 ---
 
