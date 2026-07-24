@@ -132,14 +132,6 @@ python Chatmodels/huggingface.py
 
 ---
 
-## 🤝 Contributing
-
-Contributions, suggestions, and improvements are welcome!
-
-Feel free to fork this repository and create a pull request.
-
----
-
 ## ⭐ Support
 
 If you found this repository helpful, consider giving it a **⭐ Star**.
